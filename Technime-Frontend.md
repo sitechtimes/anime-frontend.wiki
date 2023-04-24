@@ -1,4 +1,7 @@
 # Welcome to Technime Frontend
+
+***
+
 ## Setup
 
 Make sure to install the dependencies:
@@ -40,14 +43,22 @@ npm run preview
 ```
 
 Check out the [deployment documentation](https://nuxt.com/docs/getting-started/deployment) for more information.
+
+***
+
 ### **About this file**
 The purpose of this file is to provide overview, setup instructions and background information of the project. If you have joined this project as a part of the development team, please ensure this file is up to date.
 
 **Note** **: Any dependencies added / modified to this project which affect the running of the code in this git repository must be listed in this file. All developers must ensure that the instructions mentioned in this file are sufficient to enable a new developer to obtain a executable copy of the lastest code in this repository, without involvement from any other human assistance.**
 
+***
+
+
 ### Project Technical Specifications
 
 
+
+***
 
 ## Technime Employee Management App
 App Name : Technime
