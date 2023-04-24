@@ -53,13 +53,6 @@ The purpose of this file is to provide overview, setup instructions and backgrou
 
 ***
 
-
-### Project Technical Specifications
-
-
-
-***
-
 ## Technime Employee Management App
 App Name : Technime
 
