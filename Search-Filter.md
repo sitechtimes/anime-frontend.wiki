@@ -81,5 +81,38 @@ This is the same search algorithm as the navigation search bar. Refer to [Anime 
 
 ### Dropdown Filters
 
+```javascript
+searchResult.forEach((anime: animeRest) => {
+    ...
+});
+```
+The dropdown filters go through each of the anime in `searchResult`.
+
+The variable `animeGenre` is an array of all the genre the anime classify as. `hasGenre` tells if the anime includes the genre the user selected in the dropdown filter. 
+
+The anime's season, year, status, and type, is stored in `animeSeason`, `animeYear`, `animeStatus`, and `animeType` respectfully. 
+
+```javascript
+animeGenre.forEach((genre: string) => {
+    if (genre == media_genre.value) {
+	if (!newFilterAnime.includes(anime)) {
+	    hasGenre.value = true;
+	}
+    }
+});
+```
+
+For each genre the anime has, it checks to see if the anime genre matches the genre the user selected. 
+
+```javascript
+if (!newFilterAnime.includes(anime)) {
+    ...
+}
+```
+
+If yes, then it updates the `hasGenre` to `true` if the anime isn't in `newFilterAnime`.
+
+
+
 ### `sort` Dropdown Filter
 
