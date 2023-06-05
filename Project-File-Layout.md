@@ -15,17 +15,4 @@ cd anime
 * Global.css
     * File that holds all the css variables (easy change of color scheme, etc) and universal css referenced throughout the project.
 
-***
-## Components
-
-Contains all the components and are separated into files labeled after the route the component is referenced in.
-
-***
-## Routes
-
-
-***
-## app.vue
-
-_Not a folder but super important file._
 
