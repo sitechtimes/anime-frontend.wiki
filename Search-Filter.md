@@ -37,7 +37,7 @@ This generates the individual years between 1990 to 2021 and pushes it to `years
 
 ## Filter Function
 
-### Order of filter operations
+### Order of Filter Operations
 1. [Search Filter](https://github.com/sitechtimes/anime-frontend/wiki/Search-Filter/_edit#search-filter)
 2. [Dropdown Filters](https://github.com/sitechtimes/anime-frontend/wiki/Search-Filter/_edit#dropdown-filters)
 3. [`sort` Dropdown Filter](https://github.com/sitechtimes/anime-frontend/wiki/Search-Filter/_edit#sort-dropdown-filter)
