@@ -12,6 +12,15 @@ Changing the value of `animePerPage` will change the number of anime that will b
 ***
 ## Dropdown Filter Options
 
+```javascript
+userStore.getAllGenre().then((genreArr) => {
+    genreArr!.forEach((genre: { genre: string }) => {
+        genres.value.push(genre.genre);
+    });
+});
+```
+Located inside the `onMounted` function, this gets all the genres using the userStore `getAllGenre` function and updates the value of `genres`.
+
 ```javascript 
 for (let i = 2021; i >= 1990; i--) {
 	years.value.push(i.toString());
@@ -38,4 +47,29 @@ if (text.value.length > 0) {
 
 The function pushes all the available anime to the `searchResult` if the search bar is empty when the user tries to search for the anime.
 
+```javascript
+userStore.allAnime.filter((anime: animeRest) => {
+    const animeWords = anime.anime_name.toLowerCase().split(" ");
+	if (text.value.slice(-1) == " ") {
+            text.value = text.value.slice(0, -1);
+	}
+	const textResults = text.value.toLocaleLowerCase().split(" ");
+	for (let i = 0; i < animeWords.length; i++) {
+	    if (animeWords[i].startsWith(textResults[0])) {
+		if (textResults.length == 1) {
+		    searchResult.push(anime);
+		} else {
+		    textResults.forEach((word: string) => {
+			if (animeWords[i + 1] != undefined) {
+			    if (animeWords[i + 1].startsWith(word)) {
+				searchResult.push(anime);
+			    }
+			}
+		});
+  	    }
+	}
+    }
+});
+```
+This is the same search algorithm as the navigation search bar
 
