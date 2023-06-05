@@ -1,6 +1,6 @@
-## Search Algorithem
+## Search Algorithm
 
-This function exists on the search bar in the navigation bar and part of the mini search bar on `animeSearch` page. The search bar algorithm in the navigation search bar called `searchAnime`, is run on every keyup in the search input. Pressing enter will bring the user to the `animeSearch` page. The mini search bar in the `animeSearch` page only runs when the user press **Enter** or selects one of the dropdown filters value.
+This algorithm exists in the `searchAnime` function in the nav bar component and part of the `filter` function on the `animeSearch` page. 
 
 
 ```javascript
@@ -19,7 +19,7 @@ for (let i = 0; i < animeWords.length; i++) {
 ```
 
 It loops through each word in the name of each anime for all the anime. It then checks to see if any words in that particular anime start with the first word in the search input. The reason for this is to allow the user to search for any anime without typing the full name of the anime from the beginning.
-> The user could type `acad`, `hero`, `hero aca`, to search for the anime **_My Hero Academia_**
+> The user could type `acad`, `hero`, or `hero aca`, to search for the anime **_My Hero Academia_**
 
 > Typing `jutsu` wouldn't work if the user wants to search for **_Jujutsu Kaisen_**
 
