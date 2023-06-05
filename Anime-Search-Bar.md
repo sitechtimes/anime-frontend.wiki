@@ -42,6 +42,3 @@ textResults.forEach((word: string) => {
 
 Check if the rest of the search words match the rest of the anime's name if the search input contains more than one word. 
 > Typing `demon slayer` would add **_Demon Slayer: Kimetsu no Yaiba_** to the `searchResult` array but `demon slaying` wouldn't.
-
-***
-## 
