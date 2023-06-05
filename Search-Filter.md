@@ -37,6 +37,12 @@ This generates the individual years between 1990 to 2021 and pushes it to `years
 
 ## Filter Function
 
+### Order of filter operations
+1. [Search Filter](https://github.com/sitechtimes/anime-frontend/wiki/Search-Filter/_edit#search-filter)
+2. [Dropdown Filters](https://github.com/sitechtimes/anime-frontend/wiki/Search-Filter/_edit#dropdown-filter)
+3. [`sort` Dropdown Filter]
+ 
+### Search Filter
 ```javascript
 if (text.value.length > 0) {
     ...
@@ -45,7 +51,7 @@ if (text.value.length > 0) {
 }
 ```
 
-The function pushes all the available anime to the `searchResult` if the search bar is empty when the user tries to search for the anime.
+If the search bar is empty when user searches for an anime, it would push all the available anime to `searchResult`. 
 
 ```javascript
 userStore.allAnime.filter((anime: animeRest) => {
@@ -71,5 +77,9 @@ userStore.allAnime.filter((anime: animeRest) => {
     }
 });
 ```
-This is the same search algorithm as the navigation search bar
+This is the same search algorithm as the navigation search bar. Refer to [Anime Search Bar](https://github.com/sitechtimes/anime-frontend/wiki/Anime-Search-Bar) for reference and more info. 
+
+### Dropdown Filters
+
+### Sort Dropdown Filter
 
