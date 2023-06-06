@@ -141,4 +141,7 @@ This filters the anime by checking the conditions if it matches the dropdown fil
 * Number of Episodes
   * Uses the array method `sort` to sort the anime from the **highest** episode count to the **lowest** episode count.
  
+* Highest Rated
+  * Uses the array method `sort` to sort the anime from the **highest** rating to the **lowest** rating.
+
 
