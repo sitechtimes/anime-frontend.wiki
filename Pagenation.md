@@ -1,3 +1,9 @@
+## Components
+
+The user can use the forward and backward buttons or the text input to change the page. 
+
+***
+
 ## `pagenation()`
 
 ```javascript 
