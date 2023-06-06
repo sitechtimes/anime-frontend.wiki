@@ -114,19 +114,31 @@ If yes, then it updates the `hasGenre` to `true` if the anime isn't in `newFilte
 
 ```javascript
 if (
-			(animeSeason.value == media_season.value || media_season.value == "") &&
-			(animeYear.value == media_year.value || media_year.value == "") &&
-			(animeStatus == media_status.value || media_status.value == "") &&
-			(animeType == media_type.value || media_type.value == "") &&
-			(hasGenre.value || media_genre.value == "")
-		) {
-			if (!newFilterAnime.includes(anime)) {
-				newFilterAnime.push(anime);
-			}
-		}
-	});
+    (animeSeason.value == media_season.value ||      media_season.value == "") &&
+    (animeYear.value == media_year.value || media_year.value == "") &&
+    (animeStatus == media_status.value || media_status.value == "") &&
+    (animeType == media_type.value || media_type.value == "") &&
+    (hasGenre.value || media_genre.value == "")
+) {
+    if (!newFilterAnime.includes(anime)) {
+        newFilterAnime.push(anime);
+    }
+}
 ```
 This filters the anime by checking the conditions if it matches the dropdown filter option the user selected. It uses the `||`, the logical OR operator, because we  want to push the anime to `newFilterAnime` if the user selected one of the options in that particular dropdown filter or if the user hasn’t selected a value. 
 
 ### `sort` Dropdown Filter
+
+`sort` has `Release Date`, `Name A-Z`, `Number of Episodes`, and `Highest Rated` as the dropdown options. 
+
+* Release Date 
+  * Uses the array method `sort` to sort the anime from the **most recent** release date to the **oldest** release date. If the anime.season is `null`, then it is set to `"0 0"`, the lowest value. 
+
+* Name A-Z
+  * Uses the array method `sort` to sort the anime alphabetically. 
+  * > `aa` will be first then `ab`, then `ba`, then `cd`
+
+* Number of Episodes
+  * Uses the array method `sort` to sort the anime from the **highest** episode count to the **lowest** episode count.
+ 
 
